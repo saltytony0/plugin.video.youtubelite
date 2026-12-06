@@ -1,0 +1,52 @@
+name: Build add-on zip
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - '*.zip'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    if: ${{ !contains(github.event.head_commit.message || '', '[skip ci]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the add-on
+        run: |
+          test -f plugin.video.youtubelite/addon.xml
+          python3 - <<'PY'
+          import ast
+          import pathlib
+          for path in sorted(pathlib.Path('plugin.video.youtubelite').rglob('*.py')):
+              ast.parse(path.read_text(encoding='utf-8'))
+              print('ok', path)
+          PY
+
+      - name: Build plugin.video.youtubelite.zip
+        run: |
+          python3 build.py
+          unzip -l plugin.video.youtubelite.zip
+
+      - name: Commit the zip
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add plugin.video.youtubelite.zip
+          if git diff --staged --quiet; then
+            echo "The zip did not change."
+          else
+            git commit -m "Build plugin.video.youtubelite.zip [skip ci]"
+            git push
+          fi
+
+      - name: Keep the zip with the run
+        uses: actions/upload-artifact@v4
+        with:
+          name: plugin.video.youtubelite
+          path: plugin.video.youtubelite.zip

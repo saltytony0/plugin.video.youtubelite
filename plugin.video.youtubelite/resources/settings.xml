@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<settings>
+    <category label="30010">
+        <setting id="quality" type="enum" label="30011" default="2"
+                 values="480p|720p|1080p|1440p|2160p|Best available"/>
+        <setting id="player_client" type="enum" label="30012" default="0"
+                 values="Auto|iOS|Web|Android VR"/>
+    </category>
+    <category label="30013">
+        <setting id="language" type="text" label="30014" default="en"/>
+        <setting id="region" type="text" label="30015" default="US"/>
+    </category>
+</settings>

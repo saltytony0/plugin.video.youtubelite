@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plugin.video.youtubelite\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+
+msgctxt "#30000"
+msgid "Trending"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Search"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Open channel, playlist or video"
+msgstr ""
+
+msgctxt "#30003"
+msgid "Settings"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Video, playlist or channel URL or ID"
+msgstr ""
+
+msgctxt "#30005"
+msgid "Next page"
+msgstr ""
+
+msgctxt "#30006"
+msgid "Nothing found"
+msgstr ""
+
+msgctxt "#30007"
+msgid "No playable stream for this video"
+msgstr ""
+
+msgctxt "#30010"
+msgid "Playback"
+msgstr ""
+
+msgctxt "#30011"
+msgid "Highest video quality"
+msgstr ""
+
+msgctxt "#30012"
+msgid "YouTube client to ask for streams"
+msgstr ""
+
+msgctxt "#30013"
+msgid "Region and language"
+msgstr ""
+
+msgctxt "#30014"
+msgid "Interface language (en, de, fr, ...)"
+msgstr ""
+
+msgctxt "#30015"
+msgid "Region for trending (GB, US, DE, ...)"
+msgstr ""
