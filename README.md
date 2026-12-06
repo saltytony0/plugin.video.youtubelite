@@ -39,14 +39,16 @@ Any of these produces `plugin.video.youtubelite.zip`, which holds the folder
 - **On a computer:** run `python3 build.py` in this folder.
 - **On a phone:** in the Files app, long-press the `plugin.video.youtubelite`
   folder and choose **Compress**. The name of the zip does not matter to Kodi.
-- **On GitHub:** every push to `main` runs the workflow, which builds the zip
-  and commits it back to the repository root, so it can be downloaded from the
-  repository page in a browser.
+- **On GitHub:** the zip is built by `.github/workflows/build-addon.yml` on
+  every push to `main` and committed back to the repository root, so it is at
+  <https://github.com/saltytony0/plugin.video.youtubelite> as
+  `plugin.video.youtubelite.zip` — open it and tap **Download raw file**.
 
 ## Install in Kodi
 
-1. Get the zip onto the Kodi device: download it in its browser, or copy it
-   over (a USB stick, a network share, the Downloader app on Fire TV).
+1. Get the zip onto the Kodi device: download it in its browser from
+   <https://github.com/saltytony0/plugin.video.youtubelite>, or copy it over
+   (a USB stick, a network share, the Downloader app on Fire TV).
 2. In Kodi: **Add-ons → Install from zip file**, then pick the zip.
 3. Allow add-ons from unknown sources first if Kodi asks
    (**Settings → System → Add-ons → Unknown sources**).
